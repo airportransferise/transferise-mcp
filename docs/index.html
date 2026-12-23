@@ -38,7 +38,8 @@
                        "sameAs":  [
                                       "https://github.com/airportransferise",
                                       "https://chatgpt.com/plugins/plugin_asdk_app_6b00782f52f481919a5596bf12b098c7",
-                                      "https://claude.ai/plugins/id/plugin_011xH36tGh9NBQ2kjxPVtMEJ"
+                                      "https://claude.ai/plugins/id/plugin_011xH36tGh9NBQ2kjxPVtMEJ",
+                                      "https://share.google/xl8Jcw2strJKwwdkG"
                                   ]
                    },
                    {
@@ -507,6 +508,85 @@ footer .logo {
 
 /* TRANSFERISE HEADER V4 END */
 </style>
+<style id="transferise-google-business-css">
+.tgb-section {
+    width: min(1120px, calc(100% - 32px));
+    margin: 48px auto;
+    box-sizing: border-box;
+}
+.tgb-card {
+    background: linear-gradient(135deg,#191919,#101010);
+    border: 1px solid #695431;
+    border-radius: 20px;
+    padding: 32px;
+    color: #f1f1f1;
+    box-shadow: 0 12px 36px rgba(0,0,0,.18);
+}
+.tgb-top {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.tgb-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 62px;
+    height: 62px;
+    background: #fff;
+    border-radius: 16px;
+}
+.tgb-eyebrow {
+    color: #c8aa70;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+.tgb-card h2 {
+    color: #e4c68c;
+    font-size: clamp(20px,3vw,28px);
+    line-height: 1.3;
+    margin: 0;
+}
+.tgb-card p {
+    color: #c9c9c9;
+    line-height: 1.8;
+    max-width: 720px;
+    margin: 20px 0;
+}
+.tgb-location {
+    color: #d7bd88;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.tgb-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 24px;
+    border: 1px solid #c6a365;
+    border-radius: 10px;
+    color: #e4c68c !important;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s,color .2s;
+}
+.tgb-button:hover {
+    background: #c6a365;
+    color: #111 !important;
+}
+@media(max-width:600px) {
+    .tgb-section {margin: 28px auto;}
+    .tgb-card {padding: 22px;}
+    .tgb-top {gap: 12px;}
+    .tgb-icon {width: 48px;height: 48px;}
+    .tgb-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -872,6 +952,36 @@ Sabiha Gokcen (SAW) &#8599;
 
 </main>
 
+<section id="transferise-google-business" class="tgb-section">
+  <div class="tgb-card">
+    <div class="tgb-top">
+      <div class="tgb-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="38" height="38">
+          <path fill="#4285F4" d="M24 4a16 16 0 0 0-16 16c0 11 16 25 16 25s16-14 16-25A16 16 0 0 0 24 4z"/>
+          <circle cx="24" cy="20" r="6" fill="#fff"/>
+        </svg>
+      </div>
+      <div>
+        <div class="tgb-eyebrow">OFFICIAL BUSINESS PROFILE</div>
+        <h2>Transferise Airport Transfer Services</h2>
+      </div>
+    </div>
+    <p>
+      Discover private airport transfers in Antalya and Istanbul.
+      Explore customer reviews and official business information
+      on our Google Business Profile.
+    </p>
+    <div class="tgb-location">
+      Antalya &amp; Istanbul, T&uuml;rkiye
+    </div>
+    <a class="tgb-button"
+       href="https://share.google/xl8Jcw2strJKwwdkG"
+       target="_blank"
+       rel="noopener noreferrer">
+       View on Google Maps &#8599;
+    </a>
+  </div>
+</section>
 <footer>
  <div class="container">
   <div class="footer-grid">
@@ -912,6 +1022,15 @@ Sabiha Gokcen (SAW) &#8599;
    <span>Official Transferise AI Integration Hub</span>
   </div>
  </div>
+<div id="tgb-footer-link"
+     style="text-align:center;padding:16px">
+  <a href="https://share.google/xl8Jcw2strJKwwdkG"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="color:#c8aa70">
+     Official Google Business Profile
+  </a>
+</div>
 </footer>
 
 <script>
