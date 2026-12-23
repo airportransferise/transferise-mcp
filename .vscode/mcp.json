@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "transferise": {
+      "type": "http",
+      "url": "https://transferise.com/mcp"
+    }
+  }
+}

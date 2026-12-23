@@ -1,0 +1,20 @@
+{
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "com.transferise/airport-transfer",
+    "description":  "Search, compare and book private airport transfers worldwide with live prices.",
+    "title":  "Transferise",
+    "version":  "1.0.1",
+    "websiteUrl":  "https://transferise.com/ai-assistants",
+    "icons":  [
+                  {
+                      "src":  "https://transferise.com/public/uploads/branding/20260921202710-2c8f5529a3.png",
+                      "mimeType":  "image/png"
+                  }
+              ],
+    "remotes":  [
+                    {
+                        "type":  "streamable-http",
+                        "url":  "https://transferise.com/mcp"
+                    }
+                ]
+}

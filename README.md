@@ -1,0 +1,89 @@
+# Transferise - Airport Transfer MCP Server
+
+Official MCP integration for Transferise, an airport
+transfer booking platform focused on Antalya and Istanbul,
+with international transportation coverage.
+
+## Antalya Airport Transfer
+
+Search and compare private airport transfers from
+Antalya Airport (AYT) to:
+
+- Belek and Kadriye
+- Lara and Kundu
+- Side and Evrenseki
+- Alanya and Avsallar
+- Kemer and Tekirova
+- Antalya City Center and Konyaalti
+
+## Istanbul Airport Transfer
+
+Find private transportation from Istanbul Airport (IST)
+and Sabiha Gokcen Airport (SAW) to:
+
+- Taksim
+- Sultanahmet
+- Fatih
+- Sisli
+- Besiktas
+- Kadikoy
+
+## MCP Server
+
+- Name: Transferise
+- Registry ID: com.transferise/airport-transfer
+- Transport: Streamable HTTP
+- Endpoint: https://transferise.com/mcp
+
+## Capabilities
+
+- Search airports, hotels and destinations
+- Retrieve live airport transfer prices
+- Compare available vehicles
+- Search private and VIP airport transfers
+- Create airport transfer bookings
+
+## MCP Tools
+
+- search_transfer_locations
+- get_transfer_quotes
+- create_transfer_booking
+
+## Example AI Requests
+
+- Find a private transfer from Antalya Airport to Belek.
+- Compare VIP transfers from Antalya Airport to Alanya.
+- Find a transfer from Istanbul Airport to Taksim.
+- Compare transfers from Sabiha Gokcen to Sultanahmet.
+
+## Connect to Transferise
+
+Use a compatible MCP client supporting remote
+Streamable HTTP servers.
+
+MCP endpoint:
+
+https://transferise.com/mcp
+
+## Official Links
+
+- Website: https://transferise.com
+- AI Assistants: https://transferise.com/ai-assistants
+- MCP Server: https://transferise.com/mcp
+- Official Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=com.transferise%2Fairport-transfer
+
+## Security
+
+Never publish customer information, private API keys
+or booking credentials.
+
+Bookings should only be created after the customer
+has confirmed the transfer details.
+
+## About
+
+Transferise connects AI assistants with real-world
+airport transportation and live booking services.
+
+Antalya Airport Transfer | Istanbul Airport Transfer |
+Private Airport Transfers | Travel API | MCP Server
