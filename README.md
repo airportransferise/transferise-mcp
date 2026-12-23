@@ -87,3 +87,13 @@ airport transportation and live booking services.
 
 Antalya Airport Transfer | Istanbul Airport Transfer |
 Private Airport Transfers | Travel API | MCP Server
+## Multilingual Documentation
+
+- [English](docs/en.md)
+- [Turkish](docs/tr.md)
+- [German](docs/de.md)
+- [Russian](docs/ru.md)
+
+## MCP Health
+
+[![MCP Health Check](https://github.com/airportransferise/transferise-mcp/actions/workflows/mcp-health.yml/badge.svg)](https://github.com/airportransferise/transferise-mcp/actions/workflows/mcp-health.yml)

@@ -1,0 +1,25 @@
+name: MCP Health Check
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check MCP initialization
+        run: |
+          curl --fail-with-body --silent --show-error \
+            --max-time 30 \
+            -X POST https://transferise.com/mcp \
+            -H 'Content-Type: application/json' \
+            -H 'Accept: application/json, text/event-stream' \
+            -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"transferise-health","version":"1.0.0"}}}' \
+            -o response.txt
+          grep -q '"protocolVersion"' response.txt
