@@ -97,3 +97,14 @@ Private Airport Transfers | Travel API | MCP Server
 ## MCP Health
 
 [![MCP Health Check](https://github.com/airportransferise/transferise-mcp/actions/workflows/mcp-health.yml/badge.svg)](https://github.com/airportransferise/transferise-mcp/actions/workflows/mcp-health.yml)
+
+## Official AI Applications
+
+Use Transferise directly through your preferred AI assistant.
+
+- [Transferise on ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b00782f52f481919a5596bf12b098c7)
+- [Transferise on Claude](https://claude.ai/plugins/id/plugin_011xH36tGh9NBQ2kjxPVtMEJ?via=directory)
+- [Official Website](https://transferise.com)
+
+Search airport transfers, compare live prices and book
+private transportation in Antalya and Istanbul.
