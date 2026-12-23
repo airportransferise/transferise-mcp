@@ -48,3 +48,12 @@ Booking creation requires user confirmation.
 - [Turkish](https://github.com/airportransferise/transferise-mcp/blob/main/docs/tr.md)
 - [German](https://github.com/airportransferise/transferise-mcp/blob/main/docs/de.md)
 - [Russian](https://github.com/airportransferise/transferise-mcp/blob/main/docs/ru.md)
+## Official airport booking pages
+
+- [Antalya Airport Transfer (AYT)](https://transferise.com/airports/antalya-airport): Private airport transfers to Belek, Lara, Kundu, Side, Alanya, Kemer and other Antalya destinations.
+
+- [Istanbul Airport Transfer (IST)](https://transferise.com/airports/istanbul-airport): Private transfers from Istanbul Airport to hotels and city destinations.
+
+- [Sabiha Gokcen Airport Transfer (SAW)](https://transferise.com/airports/sabiha-gokcen-airport): Private transfers from Sabiha Gokcen Airport to Asian and European Istanbul.
+
+- [Transferise Homepage](https://transferise.com/): Official airport transfer booking platform.
