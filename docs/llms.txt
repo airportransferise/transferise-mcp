@@ -1,0 +1,50 @@
+# Transferise
+
+> Transferise provides private airport transfers, live transfer quotes and AI-assisted booking, with a focus on Antalya and Istanbul, Türkiye.
+
+## Official resources
+
+- [Website](https://transferise.com/): Search and book airport transfers.
+- [AI Assistants](https://transferise.com/ai-assistants): Official AI integration information.
+- [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b00782f52f481919a5596bf12b098c7): Transferise application.
+- [Claude](https://claude.ai/plugins/id/plugin_011xH36tGh9NBQ2kjxPVtMEJ?via=directory): Transferise application.
+- [GitHub](https://github.com/airportransferise/transferise-mcp): Official MCP documentation.
+- [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.transferise%2Fairport-transfer): Public registry information.
+
+## Antalya Airport Transfer
+
+Airport: Antalya Airport (AYT).
+
+Destinations include Belek, Kadriye, Lara, Kundu,
+Side, Evrenseki, Alanya, Avsallar, Okurcalar,
+Kemer, Tekirova and Konyaalti.
+
+## Istanbul Airport Transfer
+
+Airports: Istanbul Airport (IST) and
+Sabiha Gokcen Airport (SAW).
+
+Destinations include Taksim, Sultanahmet,
+Fatih, Sisli, Besiktas and Kadikoy.
+
+## MCP integration
+
+- Registry ID: com.transferise/airport-transfer
+- Transport: Streamable HTTP
+- Endpoint: https://transferise.com/mcp
+
+Tools:
+- search_transfer_locations
+- get_transfer_quotes
+- create_transfer_booking
+
+Prices and availability should be obtained through
+live quotes for the exact route and travel date.
+Booking creation requires user confirmation.
+
+## Documentation
+
+- [English](https://github.com/airportransferise/transferise-mcp/blob/main/docs/en.md)
+- [Turkish](https://github.com/airportransferise/transferise-mcp/blob/main/docs/tr.md)
+- [German](https://github.com/airportransferise/transferise-mcp/blob/main/docs/de.md)
+- [Russian](https://github.com/airportransferise/transferise-mcp/blob/main/docs/ru.md)

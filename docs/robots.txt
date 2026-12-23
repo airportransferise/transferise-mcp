@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://airportransferise.github.io/transferise-mcp/sitemap.xml
