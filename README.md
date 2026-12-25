@@ -1,5 +1,7 @@
 # Transferise - Airport Transfer MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-airportransferise-transferise-mcp-5cea80e6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-airportransferise-transferise-mcp-5cea80e6)
+
 Official MCP integration for Transferise, an airport
 transfer booking platform focused on Antalya and Istanbul,
 with international transportation coverage.
